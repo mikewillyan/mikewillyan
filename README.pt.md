@@ -42,6 +42,10 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
    Projeto de SQL Avançado diagnosticando gargalos no funil de contratação, aderência ao SLA por recrutador (`NTILE`, `DENSE_RANK`) e análise de retenção em 3, 6 e 12 meses em `1.800` requisições e `22.480` candidaturas.  
    `SQL (CTEs & Window Functions)` • `PostgreSQL / DuckDB` • `People Analytics`
 
+3. **[Pipeline Automatizado de Mercado Cambial (FX) & EDA Estatística](https://github.com/mikewillyan/market-fx-pipeline-eda)** *(Publicado)*  
+   Pipeline automatizado em Python com ingestão via REST API, quality gates e análise estatística exploratória (EDA) em 753 pregões do Banco Central Europeu (ECB) (`EUR/BRL`, `EUR/USD`, `EUR/GBP`, `EUR/CHF`, `EUR/JPY`), avaliando regimes de volatilidade, VaR, drawdowns e correlações.  
+   `Python` • `REST API` • `Pandas / NumPy` • `EDA Estatística`
+
 ---
 
 ### Contato

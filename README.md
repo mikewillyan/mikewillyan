@@ -42,6 +42,10 @@ I am a Business Intelligence and Data Analyst with **4+ years of experience** tr
    Advanced SQL analytics project diagnosing recruitment funnel bottlenecks, recruiter SLA adherence (`NTILE`, `DENSE_RANK`), and 3-, 6-, and 12-month employee retention cohorts across `1,800` requisitions and `22,480` applications.  
    `SQL (CTEs & Window Functions)` • `PostgreSQL / DuckDB` • `People Analytics`
 
+3. **[Automated FX Market Pipeline & Statistical EDA](https://github.com/mikewillyan/market-fx-pipeline-eda)** *(Live)*  
+   Automated Python REST API ingestion, data quality gates, and statistical EDA on 753 trading days of European Central Bank (ECB) FX rates (`EUR/BRL`, `EUR/USD`, `EUR/GBP`, `EUR/CHF`, `EUR/JPY`), analyzing volatility regimes, VaR, drawdowns, and cross-currency correlations.  
+   `Python` • `REST API` • `Pandas / NumPy` • `Statistical EDA`
+
 ---
 
 ### Connect with Me
