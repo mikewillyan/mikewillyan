@@ -24,8 +24,8 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
 | Área | Ferramentas & Competências |
 | :--- | :--- |
 | **BI & Visualização** | Power BI (DAX, Power Query), Excel Avançado, Dashboards de KPIs & SLAs, Data Storytelling |
-| **Dados & Modelagem** | SQL (PostgreSQL), Modelagem Relacional e Dimensional (Star Schema), Limpeza de Dados |
-| **Programação & Automação** | Python (Pandas, NumPy), Pipelines ETL/ELT, Integração de REST APIs, AWS |
+| **Dados & Modelagem** | SQL (PostgreSQL, DuckDB), Modelagem Relacional e Dimensional (Star Schema), Limpeza de Dados |
+| **Programação & Automação** | Python (Pandas, NumPy), Pipelines ETL/ELT, Integração de REST APIs, `pytest`, GitHub Actions (CI) |
 | **Analytics & Governança** | Análise Exploratória (EDA), Detecção de Anomalias, RBAC / RLS, Scrum & Kanban |
 
 ---
