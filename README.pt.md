@@ -34,7 +34,7 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
 
 > Cada projeto é estruturado em torno de um problema real de negócio, modelagem limpa e recomendações acionáveis para stakeholders.
 
-1. **[Financial Transactions, Commissions & Anomaly Analytics](https://github.com/mikewillyan/fintech-transactions-analytics)** *(Projeto Principal — Publicado)* • [Dashboard Interativo no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMzEzNjJjNGMtZjViMS00MzIzLWE0YjctNDFkMTcwYjJmZDcwIiwidCI6Ijc2MjEwYjRkLTA3ODUtNDE2Mi05OWQ2LTFlMWFkNjFmZGNlMCJ9)  
+1. **[Financial Transactions, Commissions & Anomaly Analytics](https://github.com/mikewillyan/fintech-transactions-analytics)** *(Publicado)* • [Dashboard Interativo no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMzEzNjJjNGMtZjViMS00MzIzLWE0YjctNDFkMTcwYjJmZDcwIiwidCI6Ijc2MjEwYjRkLTA3ODUtNDE2Mi05OWQ2LTFlMWFkNjFmZGNlMCJ9)  
    Solução ponta a ponta para FinTech / Private Banking com pipeline ETL e detecção de anomalias em Python, modelagem dimensional (Star Schema) em SQL e relatório interativo de 3 páginas no Power BI (`.pbip`, DAX, visuais HTML, MoM, Top-N, Horário de Pico e RLS).  
    `Python` • `SQL` • `Star Schema` • `Power BI (DAX)`
 
