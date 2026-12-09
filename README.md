@@ -38,6 +38,10 @@ I am a Business Intelligence and Data Analyst with **4+ years of experience** tr
    End-to-end Private Banking / FinTech analytics solution featuring a Python ETL & anomaly detection pipeline, PostgreSQL/DuckDB Star Schema modeling, and a 3-page interactive Power BI report (`.pbip`, DAX, custom HTML visuals, MoM, Top-N, Peak-Hour & RLS).  
    `Python` • `SQL` • `Star Schema` • `Power BI (DAX)`
 
+2. **[People Analytics: Recruitment Funnel, Hiring SLA & Retention Cohorts](https://github.com/mikewillyan/people-analytics-sql)** *(Live)*  
+   Advanced SQL analytics project diagnosing recruitment funnel bottlenecks, recruiter SLA adherence (`NTILE`, `DENSE_RANK`), and 3-, 6-, and 12-month employee retention cohorts across `1,800` requisitions and `22,480` applications.  
+   `SQL (CTEs & Window Functions)` • `PostgreSQL / DuckDB` • `People Analytics`
+
 ---
 
 ### Connect with Me

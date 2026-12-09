@@ -38,6 +38,10 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
    Solução ponta a ponta para FinTech / Private Banking com pipeline ETL e detecção de anomalias em Python, modelagem dimensional (Star Schema) em SQL e relatório interativo de 3 páginas no Power BI (`.pbip`, DAX, visuais HTML, MoM, Top-N, Horário de Pico e RLS).  
    `Python` • `SQL` • `Star Schema` • `Power BI (DAX)`
 
+2. **[People Analytics: Funil de Recrutamento, SLA de Contratação & Coortes de Retenção](https://github.com/mikewillyan/people-analytics-sql)** *(Publicado)*  
+   Projeto de SQL Avançado diagnosticando gargalos no funil de contratação, aderência a SLA por recrutador (`NTILE`, `DENSE_RANK`) e coortes de retenção de 3, 6 e 12 meses em `1.800` requisições e `22.480` candidaturas.  
+   `SQL (CTEs & Window Functions)` • `PostgreSQL / DuckDB` • `People Analytics`
+
 ---
 
 ### Contato
