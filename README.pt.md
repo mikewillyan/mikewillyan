@@ -14,7 +14,7 @@
 Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiência** transformando bases operacionais, financeiras e de RH complexas em dashboards confiáveis no **Power BI**, modelos de dados em **SQL** e pipelines automatizados em **Python**.
 
 - 🏦 **BI Financeiro & Bancário:** Construção de plataformas internas em Power BI para 7 áreas de gestão, implementação de governança/RBAC, automação de cotações via REST API e rotinas de ETL/conciliação bancária em Python e SQL com detecção de anomalias.
-- 👥 **People Analytics:** Análises completas de funil de recrutamento, aderência a SLA de contratação e dashboards de retenção por coortes (3, 6 e 12 meses) para tomada de decisão da liderança.
+- 👥 **People Analytics:** Análises completas de funil de recrutamento, aderência a SLA de contratação e dashboards de retenção (cohorts de 3, 6 e 12 meses) para tomada de decisão da liderança.
 - 🎓 **Formação:** Master of Data Science & AI (*DataTech Florida*) • Graduação em Psicologia (*UNIPÊ*).
 
 ---
@@ -38,8 +38,8 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
    Solução ponta a ponta para FinTech / Private Banking com pipeline ETL e detecção de anomalias em Python, modelagem dimensional (Star Schema) em SQL e relatório interativo de 3 páginas no Power BI (`.pbip`, DAX, visuais HTML, MoM, Top-N, Horário de Pico e RLS).  
    `Python` • `SQL` • `Star Schema` • `Power BI (DAX)`
 
-2. **[People Analytics: Funil de Recrutamento, SLA de Contratação & Coortes de Retenção](https://github.com/mikewillyan/people-analytics-sql)** *(Publicado)*  
-   Projeto de SQL Avançado diagnosticando gargalos no funil de contratação, aderência a SLA por recrutador (`NTILE`, `DENSE_RANK`) e coortes de retenção de 3, 6 e 12 meses em `1.800` requisições e `22.480` candidaturas.  
+2. **[People Analytics: Funil de Recrutamento, SLA de Contratação & Retenção (Cohorts)](https://github.com/mikewillyan/people-analytics-sql)** *(Publicado)*  
+   Projeto de SQL Avançado diagnosticando gargalos no funil de contratação, aderência ao SLA por recrutador (`NTILE`, `DENSE_RANK`) e análise de retenção em 3, 6 e 12 meses em `1.800` requisições e `22.480` candidaturas.  
    `SQL (CTEs & Window Functions)` • `PostgreSQL / DuckDB` • `People Analytics`
 
 ---
