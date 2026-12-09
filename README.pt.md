@@ -15,7 +15,7 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
 
 - 🏦 **BI Financeiro & Bancário:** Construção de plataformas internas em Power BI para 7 áreas de gestão, implementação de governança/RBAC, automação de cotações via REST API e rotinas de ETL/conciliação bancária em Python e SQL com detecção de anomalias.
 - 👥 **People Analytics:** Análises completas de funil de recrutamento, aderência a SLA de contratação e dashboards de retenção por coortes (3, 6 e 12 meses) para tomada de decisão da liderança.
-- 🎓 **Formação:** Mestrado em Data Science & AI (*DataTech Florida*) • Graduação em Psicologia (*UNIPÊ*).
+- 🎓 **Formação:** Master of Data Science & AI (*DataTech Florida*) • Graduação em Psicologia (*UNIPÊ*).
 
 ---
 
