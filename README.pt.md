@@ -5,7 +5,7 @@
 # Olá, eu sou o Mike Willyan 👋
 
 **Analista de Business Intelligence & Dados** | **Power BI • DAX • SQL • Python**  
-📍 Viseu, Portugal (Disponível para Híbrido/Presencial em Maia / Porto e Remoto — Portugal & Brasil)
+📍 Portugal
 
 ---
 
@@ -24,8 +24,8 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
 | Área | Ferramentas & Competências |
 | :--- | :--- |
 | **BI & Visualização** | Power BI (DAX, Power Query), Excel Avançado, Dashboards de KPIs & SLAs, Data Storytelling |
-| **Dados & Modelagem** | SQL (PostgreSQL, DuckDB), Modelagem Relacional e Dimensional (Star Schema), Limpeza de Dados |
-| **Programação & Automação** | Python (Pandas, NumPy, SciPy), Pipelines ETL/ELT, Integração de REST APIs, AWS |
+| **Dados & Modelagem** | SQL (PostgreSQL), Modelagem Relacional e Dimensional (Star Schema), Limpeza de Dados |
+| **Programação & Automação** | Python (Pandas, NumPy), Pipelines ETL/ELT, Integração de REST APIs, AWS |
 | **Analytics & Governança** | Análise Exploratória (EDA), Detecção de Anomalias, RBAC / RLS, Scrum & Kanban |
 
 ---
@@ -37,14 +37,6 @@ Sou Analista de Business Intelligence e Dados com **mais de 4 anos de experiênc
 1. **[Financial Transactions, Commissions & Anomaly Analytics](https://github.com/mikewillyan/fintech-transactions-analytics)** *(Projeto Principal — Publicado)* • [Dashboard Interativo no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMzEzNjJjNGMtZjViMS00MzIzLWE0YjctNDFkMTcwYjJmZDcwIiwidCI6Ijc2MjEwYjRkLTA3ODUtNDE2Mi05OWQ2LTFlMWFkNjFmZGNlMCJ9)  
    Solução ponta a ponta para FinTech / Private Banking com pipeline ETL e detecção de anomalias em Python, modelagem dimensional (Star Schema) em SQL e relatório interativo de 3 páginas no Power BI (`.pbip`, DAX, visuais HTML, MoM, Top-N, Horário de Pico e RLS).  
    `Python` • `SQL` • `Star Schema` • `Power BI (DAX)`
-
-2. **Recruitment Funnel, Hiring SLA & Retention Cohorts** *(Planejado)*  
-   Projeto diagnóstico de People Analytics focado em gargalos de conversão no funil de contratação, aderência a SLA por recrutador e coortes de retenção de 3, 6 e 12 meses.  
-   `SQL (CTEs & Window Functions)` • `Power BI` • `People Analytics`
-
-3. **Automated Market & FX Pipeline + Exploratory Data Analysis** *(Planejado)*  
-   Pipeline automatizado de ingestão via REST API com validação de qualidade de dados e análise exploratória estatística em dados reais de câmbio/mercado.  
-   `Python` • `REST API` • `ETL` • `EDA`
 
 ---
 
