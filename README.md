@@ -5,7 +5,7 @@
 # Hi, I'm Mike Willyan 👋
 
 **Business Intelligence & Data Analyst** | **Power BI • DAX • SQL • Python**  
-📍 Viseu, Portugal (Open to Hybrid/On-site in Maia / Porto & Remote — Portugal & Brazil)
+📍 Portugal
 
 ---
 
@@ -15,7 +15,7 @@ I am a Business Intelligence and Data Analyst with **4+ years of experience** tr
 
 - 🏦 **Financial & Banking BI:** Built internal Power BI platforms across 7 management areas, implemented Role-Based Access Control (RBAC), automated REST API quotation workflows, and developed Python/SQL ETL & bank reconciliation routines with anomaly detection.
 - 👥 **People Analytics:** Designed recruitment funnel analytics, hiring SLA adherence tracking, and 3-, 6-, and 12-month retention cohort dashboards for leadership.
-- 🎓 **Education:** Master in Data Science & AI (*DataTech Florida*) • B.Sc. in Psychology (*UNIPÊ*).
+- 🎓 **Education:** Master of Data Science & AI (*DataTech Florida*) • B.Sc. in Psychology (*UNIPÊ*).
 
 ---
 
